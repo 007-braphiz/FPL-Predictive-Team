@@ -1,7 +1,7 @@
 {
   "source": "fantasy.premierleague.com/api",
   "season": "2026-27",
-  "captured_at": "2026-11-20T15:50:27+00:00",
+  "captured_at": "2026-11-26T17:25:54+00:00",
   "events": [
     {
       "id": 1,
@@ -455,7 +455,7 @@
       "deadline_time_epoch": 1793444400,
       "deadline_time_game_offset": 0,
       "highest_score": 122.0,
-      "is_previous": true,
+      "is_previous": false,
       "is_current": false,
       "is_next": false,
       "cup_leagues_created": true,
@@ -511,8 +511,8 @@
       "deadline_time_epoch": 1793989800,
       "deadline_time_game_offset": 0,
       "highest_score": 139.0,
-      "is_previous": false,
-      "is_current": true,
+      "is_previous": true,
+      "is_current": false,
       "is_next": false,
       "cup_leagues_created": true,
       "h2h_ko_matches_created": true,
@@ -560,11 +560,67 @@
       "name": "Gameweek 11",
       "deadline_time": "2026-11-21T11:00:00Z",
       "release_time": null,
+      "average_entry_score": 35,
+      "finished": true,
+      "data_checked": true,
+      "highest_scoring_entry": 2293627.0,
+      "deadline_time_epoch": 1795258800,
+      "deadline_time_game_offset": 0,
+      "highest_score": 106.0,
+      "is_previous": false,
+      "is_current": true,
+      "is_next": false,
+      "cup_leagues_created": true,
+      "h2h_ko_matches_created": true,
+      "can_enter": false,
+      "can_manage": false,
+      "released": true,
+      "ranked_count": 11261396,
+      "overrides": {
+        "rules": {},
+        "scoring": {},
+        "element_types": [],
+        "pick_multiplier": null
+      },
+      "chip_plays": [
+        {
+          "chip_name": "bboost",
+          "num_played": 276872
+        },
+        {
+          "chip_name": "freehit",
+          "num_played": 56517
+        },
+        {
+          "chip_name": "wildcard",
+          "num_played": 137848
+        },
+        {
+          "chip_name": "3xc",
+          "num_played": 203038
+        }
+      ],
+      "most_selected": 411.0,
+      "most_transferred_in": 166.0,
+      "top_element": 86.0,
+      "top_element_info": {
+        "id": 86,
+        "points": 16
+      },
+      "transfers_made": 8956308,
+      "most_captained": 411.0,
+      "most_vice_captained": 1.0
+    },
+    {
+      "id": 12,
+      "name": "Gameweek 12",
+      "deadline_time": "2026-11-27T18:30:00Z",
+      "release_time": null,
       "average_entry_score": 0,
       "finished": false,
       "data_checked": false,
       "highest_scoring_entry": NaN,
-      "deadline_time_epoch": 1795258800,
+      "deadline_time_epoch": 1795804200,
       "deadline_time_game_offset": 0,
       "highest_score": NaN,
       "is_previous": false,
@@ -582,48 +638,29 @@
         "element_types": [],
         "pick_multiplier": null
       },
-      "chip_plays": [],
+      "chip_plays": [
+        {
+          "chip_name": "bboost",
+          "num_played": 7429
+        },
+        {
+          "chip_name": "freehit",
+          "num_played": 4732
+        },
+        {
+          "chip_name": "wildcard",
+          "num_played": 4241
+        },
+        {
+          "chip_name": "3xc",
+          "num_played": 2908
+        }
+      ],
       "most_selected": NaN,
       "most_transferred_in": NaN,
       "top_element": NaN,
       "top_element_info": null,
-      "transfers_made": 0,
-      "most_captained": NaN,
-      "most_vice_captained": NaN
-    },
-    {
-      "id": 12,
-      "name": "Gameweek 12",
-      "deadline_time": "2026-11-27T18:30:00Z",
-      "release_time": null,
-      "average_entry_score": 0,
-      "finished": false,
-      "data_checked": false,
-      "highest_scoring_entry": NaN,
-      "deadline_time_epoch": 1795804200,
-      "deadline_time_game_offset": 0,
-      "highest_score": NaN,
-      "is_previous": false,
-      "is_current": false,
-      "is_next": false,
-      "cup_leagues_created": false,
-      "h2h_ko_matches_created": false,
-      "can_enter": false,
-      "can_manage": false,
-      "released": true,
-      "ranked_count": 0,
-      "overrides": {
-        "rules": {},
-        "scoring": {},
-        "element_types": [],
-        "pick_multiplier": null
-      },
-      "chip_plays": [],
-      "most_selected": NaN,
-      "most_transferred_in": NaN,
-      "top_element": NaN,
-      "top_element_info": null,
-      "transfers_made": 0,
+      "transfers_made": 374413,
       "most_captained": NaN,
       "most_vice_captained": NaN
     },
