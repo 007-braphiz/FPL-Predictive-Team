@@ -3,25 +3,25 @@
 ## Data provenance
 
 - **Source:** `live`
-- **Captured:** 2026-11-26T17:25:55+00:00
+- **Captured:** 2026-11-27T17:04:58+00:00
 - **Completed gameweeks in this data:** 11
 - **Projecting:** GW12-GW14
 - **Weight on this season's team form:** 69% (the remainder comes from the pre-season difficulty prior)
 
 ### Recommended GW12 line-up - 5-3-2
 
-**Projected total: 50.5 points** (starting XI plus the captain's double)
+**Projected total: 49.0 points** (starting XI plus the captain's double)
 
 | Pos | Player            | Club | Fixture  | xP   |
 |-----|-------------------|------|----------|------|
-| MID | B.Fernandes (C)   | MUN  | BRE(H,3) | 5.02 |
-| FWD | Calvert-Lewin (V) | LEE  | COV(H,2) | 4.79 |
-| DEF | Gabriel           | ARS  | MCI(H,4) | 4.74 |
+| FWD | Calvert-Lewin (C) | LEE  | COV(H,2) | 4.79 |
+| DEF | Gabriel (V)       | ARS  | MCI(H,4) | 4.74 |
 | FWD | Haaland           | MCI  | ARS(A,5) | 4.72 |
 | MID | Mbeumo            | MUN  | BRE(H,3) | 4.68 |
 | MID | Groß              | BHA  | NEW(H,3) | 4.55 |
 | GK  | Verbruggen        | BHA  | NEW(H,3) | 3.93 |
 | DEF | Calafiori         | ARS  | MCI(H,4) | 3.80 |
+| MID | B.Fernandes       | MUN  | BRE(H,3) | 3.76 |
 | DEF | O'Shea            | IPS  | AVL(H,3) | 3.21 |
 | DEF | Ajer              | BRE  | MUN(A,3) | 3.06 |
 | DEF | Thomas            | COV  | LEE(A,3) | 2.93 |
@@ -39,38 +39,37 @@
 
 | Player        | Club | Fixture  | Start% | xP   | xP as captain |
 |---------------|------|----------|--------|------|---------------|
-| B.Fernandes   | MUN  | BRE(H,3) | 91%    | 5.02 | 10.04         |
 | Calvert-Lewin | LEE  | COV(H,2) | 95%    | 4.79 | 9.59          |
 | Gabriel       | ARS  | MCI(H,4) | 95%    | 4.74 | 9.48          |
 | Haaland       | MCI  | ARS(A,5) | 98%    | 4.72 | 9.44          |
 | Mbeumo        | MUN  | BRE(H,3) | 96%    | 4.68 | 9.36          |
 | Groß          | BHA  | NEW(H,3) | 89%    | 4.55 | 9.10          |
+| Verbruggen    | BHA  | NEW(H,3) | 100%   | 3.93 | 7.86          |
 
 ### Full squad
 
-| Pos | Player          | Club | £    | Fixture(s)                     | Start% | xP next | xP horizon |
-|-----|-----------------|------|------|--------------------------------|--------|---------|------------|
-| GK  | Verbruggen      | BHA  | 4.7  | NEW(H,3) + BOU(A,4) + NFO(A,2) | 100%   | 3.93    | 8.94       |
-| GK  | Kinsky          | TOT  | 4.4  | SUN(A,3) + FUL(H,2) + ARS(H,4) | 83%    | 2.93    | 7.56       |
-| DEF | Gabriel         | ARS  | 8.1  | MCI(H,4) + BRE(A,4) + TOT(A,3) | 95%    | 4.74    | 11.62      |
-| DEF | Calafiori       | ARS  | 5.9  | MCI(H,4) + BRE(A,4) + TOT(A,3) | 84%    | 3.80    | 9.44       |
-| DEF | Ajer            | BRE  | 4.5  | MUN(A,3) + ARS(H,4) + MCI(H,4) | 90%    | 3.06    | 7.85       |
-| DEF | Thomas          | COV  | 4.0  | LEE(A,3) + IPS(H,2) + MUN(A,3) | 69%    | 2.93    | 7.88       |
-| DEF | O'Shea          | IPS  | 4.0  | AVL(H,3) + COV(A,2) + LEE(A,3) | 83%    | 3.21    | 7.52       |
-| MID | B.Fernandes     | MUN  | 11.6 | BRE(H,3) + NEW(A,3) + COV(H,2) | 91%    | 5.02    | 12.75      |
-| MID | Mbeumo          | MUN  | 7.8  | BRE(H,3) + NEW(A,3) + COV(H,2) | 96%    | 4.68    | 11.93      |
-| MID | M.Sangaré       | BRE  | 5.3  | MUN(A,3) + ARS(H,4) + MCI(H,4) | 57%    | 2.70    | 6.57       |
-| MID | Groß            | BHA  | 6.3  | NEW(H,3) + BOU(A,4) + NFO(A,2) | 89%    | 4.55    | 10.23      |
-| MID | Slater          | HUL  | 4.5  | CRY(A,2) + NFO(H,3) + BOU(A,4) | 84%    | 2.90    | 7.01       |
-| FWD | Haaland         | MCI  | 15.8 | ARS(A,5) + LEE(H,3) + BRE(A,4) | 98%    | 4.72    | 13.24      |
-| FWD | João Pedro [0%] | CHE  | 7.6  | NFO(A,2) + CRY(H,2) + LIV(H,4) | 0%     | 0.00    | 0.00       |
-| FWD | Calvert-Lewin   | LEE  | 6.0  | COV(H,2) + MCI(A,5) + IPS(H,2) | 95%    | 4.79    | 11.54      |
+| Pos | Player            | Club | £    | Fixture(s)                     | Start% | xP next | xP horizon |
+|-----|-------------------|------|------|--------------------------------|--------|---------|------------|
+| GK  | Verbruggen        | BHA  | 4.7  | NEW(H,3) + BOU(A,4) + NFO(A,2) | 100%   | 3.93    | 8.94       |
+| GK  | Kinsky            | TOT  | 4.5  | SUN(A,3) + FUL(H,2) + ARS(H,4) | 83%    | 2.93    | 7.56       |
+| DEF | Gabriel           | ARS  | 8.1  | MCI(H,4) + BRE(A,4) + TOT(A,3) | 95%    | 4.74    | 11.62      |
+| DEF | Calafiori         | ARS  | 5.9  | MCI(H,4) + BRE(A,4) + TOT(A,3) | 84%    | 3.80    | 9.44       |
+| DEF | Ajer              | BRE  | 4.5  | MUN(A,3) + ARS(H,4) + MCI(H,4) | 90%    | 3.06    | 7.85       |
+| DEF | Thomas            | COV  | 4.0  | LEE(A,3) + IPS(H,2) + MUN(A,3) | 69%    | 2.93    | 7.88       |
+| DEF | O'Shea            | IPS  | 4.0  | AVL(H,3) + COV(A,2) + LEE(A,3) | 83%    | 3.21    | 7.52       |
+| MID | B.Fernandes [75%] | MUN  | 11.6 | BRE(H,3) + NEW(A,3) + COV(H,2) | 68%    | 3.76    | 9.56       |
+| MID | Mbeumo            | MUN  | 7.8  | BRE(H,3) + NEW(A,3) + COV(H,2) | 96%    | 4.68    | 11.93      |
+| MID | M.Sangaré         | BRE  | 5.3  | MUN(A,3) + ARS(H,4) + MCI(H,4) | 57%    | 2.70    | 6.57       |
+| MID | Groß              | BHA  | 6.3  | NEW(H,3) + BOU(A,4) + NFO(A,2) | 89%    | 4.55    | 10.23      |
+| MID | Slater            | HUL  | 4.5  | CRY(A,2) + NFO(H,3) + BOU(A,4) | 84%    | 2.90    | 7.01       |
+| FWD | Haaland           | MCI  | 15.7 | ARS(A,5) + LEE(H,3) + BRE(A,4) | 98%    | 4.72    | 13.24      |
+| FWD | João Pedro [0%]   | CHE  | 7.6  | NFO(A,2) + CRY(H,2) + LIV(H,4) | 0%     | 0.00    | 0.00       |
+| FWD | Calvert-Lewin     | LEE  | 6.0  | COV(H,2) + MCI(A,5) + IPS(H,2) | 95%    | 4.79    | 11.54      |
 
 ### Where the projected points come from
 
 | Player        | Pos | Mins  | Goals | Assist | CS    | Conc  | Saves | PenSv | DefCon | Bonus | Cards | Total |
 |---------------|-----|-------|-------|--------|-------|-------|-------|-------|--------|-------|-------|-------|
-| B.Fernandes   | MID | +1.88 | +1.80 | +0.71  | +0.18 | +0.00 | +0.00 | +0.00 | +0.09  | +0.54 | -0.17 | 5.02  |
 | Calvert-Lewin | FWD | +1.92 | +2.37 | +0.13  | +0.00 | +0.00 | +0.00 | +0.00 | +0.00  | +0.57 | -0.20 | 4.79  |
 | Gabriel       | DEF | +1.92 | +0.56 | +0.09  | +1.37 | -0.28 | +0.00 | +0.00 | +0.70  | +0.54 | -0.16 | 4.74  |
 | Haaland       | FWD | +1.95 | +1.60 | +0.13  | +0.00 | +0.00 | +0.00 | +0.00 | +0.00  | +1.08 | -0.04 | 4.72  |
@@ -78,6 +77,7 @@
 | Groß          | MID | +1.86 | +1.25 | +0.68  | +0.33 | +0.00 | +0.00 | +0.00 | +0.04  | +0.63 | -0.24 | 4.55  |
 | Verbruggen    | GK  | +2.00 | +0.00 | +0.04  | +1.49 | -0.28 | +0.34 | +0.09 | +0.00  | +0.29 | -0.04 | 3.93  |
 | Calafiori     | DEF | +1.81 | +0.62 | +0.17  | +1.20 | -0.25 | +0.00 | +0.00 | +0.11  | +0.24 | -0.11 | 3.80  |
+| B.Fernandes   | MID | +1.41 | +1.35 | +0.53  | +0.13 | +0.00 | +0.00 | +0.00 | +0.06  | +0.41 | -0.13 | 3.76  |
 | O'Shea        | DEF | +1.80 | +0.24 | +0.13  | +0.74 | -0.43 | +0.00 | +0.00 | +0.62  | +0.19 | -0.08 | 3.21  |
 | Ajer          | DEF | +1.87 | +0.24 | +0.10  | +0.79 | -0.47 | +0.00 | +0.00 | +0.68  | +0.08 | -0.23 | 3.06  |
 | Thomas        | DEF | +1.50 | +0.21 | +0.12  | +0.56 | -0.39 | +0.00 | +0.00 | +0.83  | +0.18 | -0.07 | 2.93  |
@@ -101,21 +101,21 @@ _Net gain is measured over the whole projection horizon and already includes the
 
 | Pos | Player      | Club | £   | Fixture(s)                     | Owned | xP next | xP horizon |
 |-----|-------------|------|-----|--------------------------------|-------|---------|------------|
-| MID | Tavernier   | BOU  | 6.8 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 33.8% | 4.77    | 12.56      |
-| FWD | Barry       | EVE  | 5.7 | LIV(H,4) + AVL(A,3) + FUL(H,2) | 11.3% | 4.47    | 11.49      |
+| MID | Tavernier   | BOU  | 6.8 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 34.5% | 4.77    | 12.56      |
+| FWD | Barry       | EVE  | 5.7 | LIV(H,4) + AVL(A,3) + FUL(H,2) | 10.8% | 4.47    | 11.49      |
 | MID | Gibbs-White | NFO  | 7.8 | CHE(H,4) + HUL(A,2) + BHA(H,4) | 8.7%  | 4.69    | 11.32      |
-| DEF | Van Hecke   | TOT  | 5.2 | SUN(A,3) + FUL(H,2) + ARS(H,4) | 20.0% | 4.34    | 11.18      |
-| FWD | Evanilson   | BOU  | 6.6 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 27.8% | 4.18    | 10.93      |
+| DEF | Van Hecke   | TOT  | 5.2 | SUN(A,3) + FUL(H,2) + ARS(H,4) | 21.6% | 4.34    | 11.18      |
+| FWD | Evanilson   | BOU  | 6.6 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 28.6% | 4.18    | 10.93      |
 | MID | E.Le Fée    | SUN  | 5.7 | TOT(H,3) + LIV(A,4) + NEW(A,3) | 3.1%  | 4.45    | 10.90      |
-| MID | Wirtz       | LIV  | 7.4 | EVE(A,3) + SUN(H,2) + CHE(A,4) | 11.8% | 4.15    | 10.69      |
-| MID | Palmer      | CHE  | 9.8 | NFO(A,2) + CRY(H,2) + LIV(H,4) | 26.9% | 3.79    | 10.69      |
-| DEF | Hill        | BOU  | 5.7 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 4.8%  | 4.01    | 10.50      |
-| MID | Rogers      | CHE  | 8.3 | NFO(A,2) + CRY(H,2) + LIV(H,4) | 54.6% | 3.73    | 10.36      |
-| FWD | N.Jackson   | AVL  | 7.3 | IPS(A,2) + EVE(H,3) + CRY(H,2) | 36.7% | 4.03    | 10.31      |
-| DEF | De Cuyper   | BHA  | 5.5 | NEW(H,3) + BOU(A,4) + NFO(A,2) | 50.4% | 4.94    | 10.28      |
-| DEF | Bogle       | LEE  | 4.8 | COV(H,2) + MCI(A,5) + IPS(H,2) | 12.1% | 4.70    | 10.26      |
+| MID | Wirtz       | LIV  | 7.5 | EVE(A,3) + SUN(H,2) + CHE(A,4) | 16.4% | 4.15    | 10.69      |
+| MID | Palmer      | CHE  | 9.8 | NFO(A,2) + CRY(H,2) + LIV(H,4) | 25.7% | 3.79    | 10.69      |
+| DEF | Hill        | BOU  | 5.7 | FUL(A,3) + BHA(H,4) + HUL(H,2) | 5.6%  | 4.01    | 10.50      |
+| MID | Rogers      | CHE  | 8.3 | NFO(A,2) + CRY(H,2) + LIV(H,4) | 54.5% | 3.73    | 10.36      |
+| FWD | N.Jackson   | AVL  | 7.3 | IPS(A,2) + EVE(H,3) + CRY(H,2) | 37.4% | 4.03    | 10.31      |
+| DEF | De Cuyper   | BHA  | 5.6 | NEW(H,3) + BOU(A,4) + NFO(A,2) | 51.1% | 4.94    | 10.28      |
+| DEF | Bogle       | LEE  | 4.8 | COV(H,2) + MCI(A,5) + IPS(H,2) | 12.9% | 4.70    | 10.26      |
 | MID | McGinn      | AVL  | 5.5 | IPS(A,2) + EVE(H,3) + CRY(H,2) | 4.9%  | 3.97    | 10.22      |
-| DEF | Justin      | LEE  | 4.5 | COV(H,2) + MCI(A,5) + IPS(H,2) | 2.7%  | 4.49    | 10.19      |
+| DEF | Justin      | LEE  | 4.5 | COV(H,2) + MCI(A,5) + IPS(H,2) | 2.9%  | 4.49    | 10.19      |
 
 ### Team ratings
 
