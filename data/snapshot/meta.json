@@ -1,7 +1,7 @@
 {
   "source": "fantasy.premierleague.com/api",
   "season": "2026-27",
-  "captured_at": "2026-12-04T06:44:45+00:00",
+  "captured_at": "2026-12-04T15:31:58+00:00",
   "events": [
     {
       "id": 1,
@@ -672,9 +672,9 @@
       "name": "Gameweek 13",
       "deadline_time": "2026-12-01T18:30:00Z",
       "release_time": null,
-      "average_entry_score": 39,
-      "finished": false,
-      "data_checked": false,
+      "average_entry_score": 43,
+      "finished": true,
+      "data_checked": true,
       "highest_scoring_entry": 9400099.0,
       "deadline_time_epoch": 1796149800,
       "deadline_time_game_offset": 0,
@@ -687,7 +687,7 @@
       "can_enter": false,
       "can_manage": false,
       "released": true,
-      "ranked_count": 11306508,
+      "ranked_count": 11306462,
       "overrides": {
         "rules": {},
         "scoring": {},
@@ -738,8 +738,8 @@
       "is_previous": false,
       "is_current": false,
       "is_next": true,
-      "cup_leagues_created": false,
-      "h2h_ko_matches_created": false,
+      "cup_leagues_created": true,
+      "h2h_ko_matches_created": true,
       "can_enter": true,
       "can_manage": true,
       "released": true,
