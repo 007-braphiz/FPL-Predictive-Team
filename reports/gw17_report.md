@@ -3,7 +3,7 @@
 ## Data provenance
 
 - **Source:** `live`
-- **Captured:** 2026-12-24T14:31:28+00:00
+- **Captured:** 2026-12-25T14:25:49+00:00
 - **Completed gameweeks in this data:** 16
 - **Projecting:** GW17-GW19
 - **Weight on this season's team form:** 76% (the remainder comes from the pre-season difficulty prior)
@@ -101,19 +101,19 @@ _Net gain is measured over the whole projection horizon and already includes the
 
 | Pos | Player      | Club | £   | Fixture(s)                     | Owned | xP next | xP horizon |
 |-----|-------------|------|-----|--------------------------------|-------|---------|------------|
-| MID | Gibbs-White | NFO  | 8.0 | MUN(A,3) + NEW(A,3) + FUL(H,2) | 14.9% | 4.91    | 12.23      |
-| DEF | De Cuyper   | BHA  | 5.8 | FUL(A,2) + TOT(A,3) + MUN(H,2) | 55.2% | 4.69    | 11.53      |
+| MID | Gibbs-White | NFO  | 8.0 | MUN(A,3) + NEW(A,3) + FUL(H,2) | 14.7% | 4.91    | 12.23      |
+| DEF | De Cuyper   | BHA  | 5.8 | FUL(A,2) + TOT(A,3) + MUN(H,2) | 55.4% | 4.69    | 11.53      |
 | MID | Wirtz       | LIV  | 8.1 | HUL(A,3) + AVL(A,3) + COV(H,2) | 37.3% | 4.43    | 11.50      |
-| MID | Tavernier   | BOU  | 6.8 | TOT(A,3) + CRY(A,2) + AVL(H,3) | 34.1% | 4.09    | 11.47      |
-| MID | Ødegaard    | ARS  | 6.8 | CRY(A,2) + FUL(A,2) + IPS(H,2) | 20.0% | 4.43    | 11.09      |
+| MID | Tavernier   | BOU  | 6.8 | TOT(A,3) + CRY(A,2) + AVL(H,3) | 33.2% | 4.09    | 11.47      |
+| MID | Ødegaard    | ARS  | 6.8 | CRY(A,2) + FUL(A,2) + IPS(H,2) | 20.1% | 4.43    | 11.09      |
 | FWD | Barry       | EVE  | 5.7 | SUN(H,2) + MCI(H,4) + LEE(A,4) | 11.5% | 4.87    | 11.01      |
-| MID | Barnes      | NEW  | 6.6 | MCI(H,4) + NFO(H,2) + CHE(A,4) | 24.8% | 4.28    | 10.90      |
-| FWD | Thiago      | BRE  | 7.9 | IPS(A,2) + COV(A,2) + CRY(H,2) | 10.1% | 4.29    | 10.89      |
-| DEF | Hill        | BOU  | 6.0 | TOT(A,3) + CRY(A,2) + AVL(H,3) | 13.3% | 3.99    | 10.45      |
+| MID | Barnes      | NEW  | 6.6 | MCI(H,4) + NFO(H,2) + CHE(A,4) | 24.9% | 4.28    | 10.90      |
+| FWD | Thiago      | BRE  | 7.9 | IPS(A,2) + COV(A,2) + CRY(H,2) | 10.7% | 4.29    | 10.89      |
+| DEF | Hill        | BOU  | 6.0 | TOT(A,3) + CRY(A,2) + AVL(H,3) | 13.2% | 3.99    | 10.45      |
 | MID | Palmer      | CHE  | 9.5 | COV(A,2) + IPS(A,2) + NEW(H,3) | 16.8% | 4.08    | 10.39      |
-| DEF | Van Hecke   | TOT  | 5.2 | BOU(H,3) + BHA(H,4) + MCI(A,5) | 19.9% | 4.39    | 10.36      |
-| MID | Rogers      | CHE  | 8.0 | COV(A,2) + IPS(A,2) + NEW(H,3) | 42.3% | 4.05    | 10.31      |
-| DEF | Muharemović | LEE  | 5.5 | AVL(A,3) + HUL(A,3) + EVE(H,3) | 15.5% | 3.85    | 10.21      |
+| DEF | Van Hecke   | TOT  | 5.2 | BOU(H,3) + BHA(H,4) + MCI(A,5) | 19.7% | 4.39    | 10.36      |
+| MID | Rogers      | CHE  | 8.0 | COV(A,2) + IPS(A,2) + NEW(H,3) | 42.4% | 4.05    | 10.31      |
+| DEF | Muharemović | LEE  | 5.5 | AVL(A,3) + HUL(A,3) + EVE(H,3) | 15.6% | 3.85    | 10.21      |
 | DEF | Silva       | BOU  | 5.3 | TOT(A,3) + CRY(A,2) + AVL(H,3) | 7.6%  | 3.80    | 10.20      |
 | DEF | Bogle       | LEE  | 4.9 | AVL(A,3) + HUL(A,3) + EVE(H,3) | 12.3% | 3.70    | 10.19      |
 
